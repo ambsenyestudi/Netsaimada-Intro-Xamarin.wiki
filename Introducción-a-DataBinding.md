@@ -11,3 +11,21 @@ Date
 Receipt
 
 _Es cuestión de gustos pero yo lo voy a llamar ExpenseModel_
+
+## ViewModel
+Como sabemos en MVVM la vista es agnostica de funcionalidad, así que necesitaremos un modelo para que esta reciba cambios.
+Sigamos organizando nuestro proyecto y creemos la carpeta ViewModels
+
+Como Ahora quedemos Editar un Gasto, crearemos una clase que herede de BindableObject ara dicho cometido.
+
+_De nuevo es cuestión de gusto pero yo llamaré EditExpenseViewModel_
+
+Lo único que nos hace falta es crear un campo Bindable, por tanto crearemos un campo del tipo del modelo lo inicializaremos en el constructor de la vista y ya lo tendremos listo
+
+Adicionalmente solo necesitaremos un comando que notifique los cambios en el model para que la vista actualize el enlace.
+
+_Un **Command** no es mas que un metodo normal que no devulve nada y **enlazado a un botón**, se dispara al clicarlo._
+
+## Enlazamos la vista y ya funciona todo
+
+en el archivo .xaml.cs, dentro del constructor hay que inicializar el dataContext
