@@ -33,6 +33,12 @@ Ejemplo de EditExpenseViewModel
 ## Enlazamos la vista y ya funciona todo
 
 En el archivo de la vista .xaml.cs, dentro del constructor hay que inicializar el dataContext.
-Esto no es muy correcto a nivel organiztivo pero por propsitos didácticos de momento lo haremos así
+Esto no es muy correcto a nivel organizativo pero por propósitos didácticos de momento lo haremos así
+
 ![BindingContext](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/03InicializarBindingContextEditExpenseView.PNG)
-D
+
+Ahora tenemos que crear una vista con dos tipos Enlace a datos:
+1. OneWay (por defecto) solo lectura
+2. TwoWay lectura y escritura
+
+Para ello necesitaremos dos juegos de datos que representen los campos del modelo, uno para representar el modelo actual y otro para campos de modificación del modelo actual
