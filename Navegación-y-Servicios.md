@@ -20,3 +20,4 @@ En este servicio necesitaremos una la NavigationPage (un tipo de page de Xamarin
 
 Dicha NavigationPAge debes asignarse a la propiedad MainPage de nuestra App
 
+Super importante nuestra ApplicationResource tiene que tener un [ResourceDictionary](https://developer.xamarin.com/guides/xamarin-forms/xaml/resource-dictionaries/)
