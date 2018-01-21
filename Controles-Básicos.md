@@ -39,10 +39,14 @@ _Si cambiamos las **VerticalOptions** o **HorizontalOptions** podemos conseguir 
 
 Veamos ahora unos ejemplos de XAML con su UI
 
-Aquí StackLayout
+El ejemplo de UI combinando los dos Layouts
+
+![UILayouts](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/04UILayouts.png)
+
+Aquí el código XAML para StackLayout
 
 ![Stackpanel](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/00StackLayour.PNG)
 
-Aquí Grid
+Aquí el código XAML para Grid
 
 ![Grid](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/01Grid.PNG)
