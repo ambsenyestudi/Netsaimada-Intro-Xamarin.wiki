@@ -41,4 +41,30 @@ Ahora tenemos que crear una vista con dos tipos Enlace a datos:
 1. OneWay (por defecto) solo lectura
 2. TwoWay lectura y escritura
 
-Para ello necesitaremos dos juegos de datos que representen los campos del modelo, uno para representar el modelo actual y otro para campos de modificación del modelo actual
+Para ello necesitaremos dos juegos de datos que representen los campos del modelo, uno para representar el modelo actual
+
+![ExpenseUIModel](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/05EditExpenseLayout01.png)
+
+
+El siguiente juego de campos para modificación del modelo actual y un botón que tiene enlazado el comando para actualizar los Labels del modelo actual
+
+
+![EditExpenseUIModel](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/06EditExpenseLayout02.png)
+
+Vemos que en las anteriores capturas se refleja el modelo por defecto que creamos en el viewmodel. Para que eso pase tenemos que enlazar los campos en el XAML de la vista.
+
+## Binding declarativos en nuestro XAML
+
+Un Binding declarativo sucede en una propiedad expuesta por un control, por ejemplo en un Label la propiead text. Dentro de la definición de Binding tenemos que hacer referencia a un elemento o a una propiedad de un elemento.
+Para un elemento podemos ver el ejemplo de un comando
+
+`<Button Text="Update" Command="{Binding UpdateCommand}"/>` 
+
+Para ver una propiedad de un elemento podemos ver por ejemplo un Label que se enlaza a un campo del la Propiedad Expense de nuestro ViewModel que a su vez es de tipo ExpenseModel
+
+`<Label Text="{Binding Expense.Company}"/>`
+
+Vemoms que simplemente se compone de la estructura PropiedadDelControl = "{Binding NuestroElemento}"
+
+Hecho esto para todos los Labels, Entries y Botón correspondiente de la vista, ya tenemos una vist enlazada que actualiza sus campos al apretar el botón update
+
