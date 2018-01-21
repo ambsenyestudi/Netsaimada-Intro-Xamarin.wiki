@@ -26,6 +26,13 @@ Adicionalmente solo necesitaremos un comando que notifique los cambios en el mod
 
 _Un **Command** no es mas que un metodo normal que no devulve nada y **enlazado a un botón**, se dispara al clicarlo._
 
+Ejemplo de EditExpenseViewModel
+
+![Edit expense](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/02EditExpanseViewModel.PNG)
+
 ## Enlazamos la vista y ya funciona todo
 
-en el archivo .xaml.cs, dentro del constructor hay que inicializar el dataContext
+En el archivo de la vista .xaml.cs, dentro del constructor hay que inicializar el dataContext.
+Esto no es muy correcto a nivel organiztivo pero por propsitos didácticos de momento lo haremos así
+![BindingContext](https://github.com/ambsenyestudi/Netsaimada-Intro-Xamarin/blob/master/ImageFigures/03InicializarBindingContextEditExpenseView.PNG)
+D
