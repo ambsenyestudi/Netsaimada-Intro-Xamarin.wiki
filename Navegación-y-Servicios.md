@@ -16,5 +16,7 @@ Navigation Service
 
 En este servicio necesitaremos una la NavigationPage (un tipo de page de Xamarin forms que permite la navegación).
 
+[Tipos de Navegación en Xamarin Forms](https://developer.xamarin.com/guides/xamarin-forms/application-fundamentals/navigation/)
+
 Dicha NavigationPAge debes asignarse a la propiedad MainPage de nuestra App
 
