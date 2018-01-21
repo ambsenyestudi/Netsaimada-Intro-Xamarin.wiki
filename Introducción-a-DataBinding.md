@@ -68,3 +68,4 @@ Vemoms que simplemente se compone de la estructura PropiedadDelControl = "{Bindi
 
 Hecho esto para todos los Labels, Entries y Botón correspondiente de la vista, ya tenemos una vist enlazada que actualiza sus campos al apretar el botón update
 
+[Mas información sobre databinding](https://developer.xamarin.com/guides/xamarin-forms/xaml/xaml-basics/data_binding_basics/)
