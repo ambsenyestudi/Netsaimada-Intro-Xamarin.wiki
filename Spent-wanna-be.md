@@ -1,1 +1,1 @@
-En
+He tenido que usar el MessagingCenter en el Notifiction Service
