@@ -1,3 +1,8 @@
+Para la vista de NewExpenseView
+Hemos repetido lo mismo que el de edición. 
+En el viewModel tenemos una propiedad tipo ExpenseModel y enlazamos todos sus propiedades a los Entry en que vamos a escribir. Para poder operar en la vista hemos hecho un botón reset (borra todos los campos) y un botón Save que guarda a través del servicio de datos. Ambos tienes sus respectivos comandos enlazado a los botones
+Como apunte ya que teníamos una Commando Reset, me ha parecido que al resetare el Date fuera la fecha y hora actual.
+
 He tenido que usar el MessagingCenter en el Notifiction Service en dos ocasiones
 1. Para propagar el evento NavigationPage_Pushed
 2. Para enviare el model seleccionado desde la vista de lista para editarlo
